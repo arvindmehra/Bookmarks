@@ -1,0 +1,4 @@
+#Learning Resources
+
+1. https://github.com/ayarotsky/awesome-rails-with-postgres
+2. https://rails.market/projects/the-rails-8-way
